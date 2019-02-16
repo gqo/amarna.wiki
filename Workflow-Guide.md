@@ -6,7 +6,7 @@ The image below will serve as a guideline for how we will conduct work in the re
 # Feature Branch Naming
 The naming strategy will be as follows: `name/feature/short-desc`
 
-`name` represents a your identifier as a contributor within the system. For example, `gqo` is the identifier I will use. This should be as short as possible while remaining unique. Remain consistent.
+`name` represents your identifier as a contributor within the system. For example, `gqo` is the identifier I will use. This should be as short as possible while remaining unique. Remain consistent.
 
 `feature` represents the part of the system you're working on. Examples of this include: `messagequeue`, `agentdomain`, `pointofsaleclient`, etc. Again, try to remain consistent. I suggest using the names of the directories as a guideline.
 
