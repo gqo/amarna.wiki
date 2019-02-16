@@ -1,4 +1,4 @@
-This guide is meant as a simple introduction to the git workflow of the Revolv repository. It assumes a familiarity with git and GitHub.
+This guide is meant as a simple introduction to the git workflow of the Amarna repository. It assumes a familiarity with git and GitHub.
 
 # Branching Strategy
 The image below will serve as a guideline for how we will conduct work in the repository. Most of the work will be in the develop branch. All pulls between branches will be facilitated through pull requests to allow for suitable code review. Once the pull request is reviewed, we will squash (combine all commits into one) and then merge the changes.
